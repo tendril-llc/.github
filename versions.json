@@ -1,5 +1,5 @@
 {
-  "connect": "10.8.5",
+  "connect": "10.9.12",
   "kestrel": "1.0.0.96",
   "kestrel-enforce": true
 }
